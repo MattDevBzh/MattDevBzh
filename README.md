@@ -12,7 +12,7 @@ Avec **Agentibou**, je vois d’un coup d’œil quand mon agent a terminé sa r
 
 <p align="center">
   <a href="https://mattdevbzh.github.io/Agentibou/#demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MattDevBzh/Agentibou/main/docs/visuels/agentibou-fixe.webp"><img src="https://raw.githubusercontent.com/MattDevBzh/Agentibou/main/docs/visuels/agentibou.webp" width="49%" alt="Agentibou · Voir Vic au travail dans la démo interactive"></picture></a>
-  <a href="https://mattdevbzh.github.io/BasketDesktop-site/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop-site/main/assets/basketdesktop-fixe.webp"><img src="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop-site/main/assets/basketdesktop.webp" width="49%" alt="BasketDesktop · Découvrir le jeu pour Windows et macOS"></picture></a>
+  <a href="https://github.com/MattDevBzh/BasketDesktop#readme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop/main/docs/visuels/basketdesktop-fixe.webp"><img src="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop/main/docs/visuels/basketdesktop.webp" width="49%" alt="BasketDesktop · Découvrir le jeu pour Windows et macOS"></picture></a>
 </p>
 
 **Côté code** · Sur Agentibou, [un test Windows](https://github.com/MattDevBzh/Agentibou/blob/main/.github/workflows/test-installed-update.yml) installe une ancienne version et [vérifie dans l’application](https://github.com/MattDevBzh/Agentibou/blob/main/scripts/test-installed-update.cjs) que la mise à jour est prête.
