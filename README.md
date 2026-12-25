@@ -6,6 +6,10 @@ Je développe des applications en **C# et .NET** depuis 15 ans. J’aime faire �
 
 Comment guider un **agent IA** dans un monolithe de vingt ans ? Je lui donne les repères que j’aurais aimé trouver en arrivant sur le projet, des conventions de code aux tests à lancer selon la modification.
 
+### 100 % vibe coding
+
+Tous mes projets publics ont été développés intégralement avec des agents IA. Je définis le besoin, j’oriente les choix techniques, je teste et je challenge les résultats. L’IA écrit le code, je garde la main sur le produit.
+
 ### Sur mon bureau
 
 J’ai créé **Agentibou** pour qu’un petit compagnon animé me signale quand mon agent a fini de répondre. Et **BasketDesktop** pour les fois où il prend son temps. Avec **KerAI**, compatible **exclusivement avec GitHub Copilot**, je répartis le travail entre mes agents et je valide leurs propositions.
