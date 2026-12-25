@@ -2,19 +2,24 @@
 
 ## Salut, moi c’est Matt.
 
-Depuis 15 ans, je développe des applications en **C# et .NET**. J’aime faire évoluer celles qui ont déjà une longue histoire, du schéma **SQL Server** aux pipelines **Azure DevOps**.
+Je développe des applications en **C# et .NET** depuis 15 ans. J’aime faire évoluer celles qui ont déjà une longue histoire, du schéma **SQL Server** aux pipelines **Azure DevOps**.
 
-Comment aider un **agent IA** à se repérer dans un monolithe de vingt ans ? C’est ce que j’explore en documentant les conventions du projet et les tests à lancer pour chaque modification.
+Comment guider un **agent IA** dans un monolithe de vingt ans ? Je lui donne les repères que j’aurais aimé trouver en arrivant sur le projet, des conventions de code aux tests à lancer selon la modification.
 
 ### Sur mon bureau
 
-Avec **Agentibou**, je vois d’un coup d’œil quand mon agent a terminé sa réponse. En attendant, je tente un tir à trois points sur **BasketDesktop**.
+J’ai créé **Agentibou** pour qu’un petit compagnon animé me signale quand mon agent a fini de répondre. Et **BasketDesktop** pour les fois où il prend son temps.
 
 <p align="center">
   <a href="https://mattdevbzh.github.io/Agentibou/#demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MattDevBzh/Agentibou/main/docs/visuels/agentibou-fixe.webp"><img src="https://raw.githubusercontent.com/MattDevBzh/Agentibou/main/docs/visuels/agentibou.webp" width="49%" alt="Agentibou · Voir Vic au travail dans la démo interactive"></picture></a>
-  <a href="https://github.com/MattDevBzh/BasketDesktop#readme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop/main/docs/visuels/basketdesktop-fixe.webp"><img src="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop/main/docs/visuels/basketdesktop.webp" width="49%" alt="BasketDesktop · Découvrir le jeu pour Windows et macOS"></picture></a>
+  <a href="https://mattdevbzh.github.io/BasketDesktop/#demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop/main/docs/visuels/basketdesktop-fixe.webp"><img src="https://raw.githubusercontent.com/MattDevBzh/BasketDesktop/main/docs/visuels/basketdesktop.webp" width="49%" alt="BasketDesktop · Tenter un tir dans la démo jouable"></picture></a>
 </p>
 
-**Côté code** · Sur Agentibou, [un test Windows](https://github.com/MattDevBzh/Agentibou/blob/main/.github/workflows/test-installed-update.yml) installe une ancienne version et [vérifie dans l’application](https://github.com/MattDevBzh/Agentibou/blob/main/scripts/test-installed-update.cjs) que la mise à jour est prête.
+**[Agentibou](https://github.com/MattDevBzh/Agentibou)** · [Voir Vic au travail](https://mattdevbzh.github.io/Agentibou/#demo) · [Télécharger pour Windows ou Mac](https://mattdevbzh.github.io/Agentibou/#telecharger)
 
-**Côté blog** · Dans [Le dev, c’est dièse](https://mattdevbzh.github.io/), je pars d’un café et de ses commandes pour expliquer le C#, des variables aux [principes SOLID](https://mattdevbzh.github.io/2025/07/09/solid.html).
+**[BasketDesktop](https://github.com/MattDevBzh/BasketDesktop)** · [Tenter un trois points](https://mattdevbzh.github.io/BasketDesktop/#demo) · [Télécharger pour Windows ou Mac](https://mattdevbzh.github.io/BasketDesktop/#telecharger)
+
+### Côté code
+
+- Pour **Agentibou**, [un test Windows](https://github.com/MattDevBzh/Agentibou/blob/main/.github/workflows/test-installed-update.yml) installe une ancienne version, puis [vérifie dans l’application](https://github.com/MattDevBzh/Agentibou/blob/main/scripts/test-installed-update.cjs) que la mise à jour est prête.
+- [La démo de **BasketDesktop**](https://github.com/MattDevBzh/BasketDesktop/blob/main/website/demo.mjs) utilise le même [moteur physique](https://github.com/MattDevBzh/BasketDesktop/blob/main/src/physics.mjs) que le jeu. Essaie de faire une pause juste avant de lâcher le ballon. Il tombe tout droit.
